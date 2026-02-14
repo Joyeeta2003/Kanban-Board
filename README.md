@@ -52,4 +52,4 @@ kanban-board/
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/Joyeeta2003/Real-Time-Search-Filter/tree/main/Kanban-Board
+   git clone https://github.com/Joyeeta2003/Kanban-Board
